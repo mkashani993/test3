@@ -11,6 +11,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
+        backgroundColor: Colors.amberAccent,
         appBar: AppBar(title: Text('MyApp')),
         body: Column(
           children: [Text('data1'), Text('data2'), Text('data3'), Text('newdata')],
