@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(title: Text('MyApp')),
-        body: Column(children: [Text('data1')]),
+        body: Column(children: [Text('data1'), Text('data2')]),
       ),
     );
   }
