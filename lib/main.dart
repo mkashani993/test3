@@ -14,7 +14,13 @@ class MyApp extends StatelessWidget {
         backgroundColor: Colors.amberAccent,
         appBar: AppBar(title: Text('MyApp')),
         body: Column(
-          children: [Text('data1'), Text('data2'), Text('data3'), Text('newdata')],
+          children: [
+            Text('data1'),
+            Text('data2'),
+            Text('data3'),
+            Text('newdata'),
+            Text('6'),
+          ],
         ),
       ),
     );
