@@ -9,6 +9,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Scaffold(appBar: AppBar(title: Text('MyApp'))));
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(title: Text('MyApp')),
+        body: Column(children: [Text('data1')]),
+      ),
+    );
   }
 }
