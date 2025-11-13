@@ -25,9 +25,19 @@ class MyApp extends StatelessWidget {
             Text('9'),
             Text('10'),
             Text('11'),
+            Text('12'),
           ],
         ),
       ),
     );
+  }
+}
+
+class MyPage extends StatelessWidget {
+  const MyPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container();
   }
 }
